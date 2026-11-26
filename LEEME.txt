@@ -1,0 +1,6 @@
+CÓMO EJECUTAR (deja logo_unalm.png y .streamlit en la misma carpeta)
+1. Copia Dataset_Masivo_Agricola_Global.csv en esta carpeta (junto a app.py).
+2. Abre una terminal en esta carpeta.
+3. pip install -r requirements.txt
+4. streamlit run app.py
+Se abre en el navegador (http://localhost:8501).
